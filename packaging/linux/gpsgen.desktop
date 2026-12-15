@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=GPSGen
+GenericName=GPS signal simulator
+Comment=GPS L1 signal simulator for HackRF (wired receiver tests)
+Exec=gpsgen
+Icon=gpsgen
+Terminal=false
+Categories=HamRadio;Science;Utility;
+Keywords=GPS;GNSS;HackRF;SDR;simulator;

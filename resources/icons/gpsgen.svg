@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e4d6b"/>
+      <stop offset="1" stop-color="#0f2b3d"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="url(#bg)"/>
+  <!-- satellite -->
+  <g transform="translate(92 92) rotate(-45)">
+    <rect x="-46" y="-14" width="30" height="28" rx="3" fill="#7fd1e8"/>
+    <rect x="16" y="-14" width="30" height="28" rx="3" fill="#7fd1e8"/>
+    <rect x="-16" y="-3" width="32" height="6" fill="#cfd8dc"/>
+    <rect x="-12" y="-18" width="24" height="36" rx="5" fill="#eceff1"/>
+    <path d="M-44 -4 H-18 M-44 4 H-18 M18 -4 H44 M18 4 H44" stroke="#1e4d6b" stroke-width="2"/>
+  </g>
+  <!-- signal arcs -->
+  <g fill="none" stroke="#26c6a6" stroke-linecap="round" stroke-width="12">
+    <path d="M150 190 A40 40 0 0 1 190 150"/>
+    <path d="M114 190 A76 76 0 0 1 190 114"/>
+  </g>
+  <circle cx="190" cy="190" r="16" fill="#ff7043"/>
+</svg>
